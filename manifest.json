@@ -1,0 +1,179 @@
+{
+
+  "name": "Chat de Superhéroes",
+  "short_name": "SuperChat",
+  "description": "Aplicación PWA de chat para superhéroes de Marvel. Permite seleccionar un personaje y enviar mensajes en tiempo real.",
+  "version": "1.0.0",
+  "lang": "es",
+  "dir": "ltr",
+  "id": "com.uptc.superchat",
+
+  "icons": [
+    {
+      "src": "img/icons/icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "img/icons/icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "img/icons/icon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "img/icons/icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "img/icons/icon-152x152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "img/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "img/icons/icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "img/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+
+  "screenshots": [
+    {
+      "src": "img/avatars/spiderman.jpg",
+      "sizes": "300x300",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Pantalla de selección de personaje"
+    }
+  ],
+
+  
+
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui", "browser"],
+  "orientation": "portrait",
+  "theme_color": "#3498db",
+  "background_color": "#dde1e2",
+
+ 
+
+  "permissions_policy": {
+    "geolocation": ["self"],
+    "camera": ["self"],
+    "microphone": ["self"],
+    "notifications": ["self"]
+  },
+
+  "share_target": {
+    "action": "/index.html",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+
+  "file_handlers": [
+    {
+      "action": "/index.html",
+      "accept": {
+        "image/png": [".png"],
+        "image/jpeg": [".jpg", ".jpeg"]
+      },
+      "icons": [
+        {
+          "src": "img/icons/icon-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ],
+      "launch_type": "single-client"
+    }
+  ],
+
+  "protocol_handlers": [
+    {
+      "protocol": "web+superchat",
+      "url": "/index.html?message=%s"
+    }
+  ],
+
+  
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://superchat.uptc.edu.co/manifest.json"
+    }
+  ],
+
+  "handle_links": "preferred",
+
+  "launch_handler": {
+    "client_mode": ["focus-existing", "auto"]
+  },
+
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+
+  
+
+  "categories": ["social", "entertainment", "games"],
+
+  "shortcuts": [
+    {
+      "name": "Nuevo Mensaje",
+      "short_name": "Mensaje",
+      "description": "Abre el modal para escribir un nuevo mensaje",
+      "url": "/index.html?action=nuevo",
+      "icons": [
+        {
+          "src": "img/icons/icon-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Spiderman",
+      "short_name": "Spidey",
+      "description": "Ingresar como Spiderman",
+      "url": "/index.html?user=spiderman",
+      "icons": [
+        {
+          "src": "img/icons/icon-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+
+  "iarc_rating_id": "e84b072d-71b3-4d3e-86ae-31a8ce4e53b7"
+}
